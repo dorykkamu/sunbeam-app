@@ -19,3 +19,24 @@ gradle-app.setting
 .project
 # JDT-specific (Eclipse Java Development Tools)
 .classpath
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE / OS
+.idea/
+*.iml
+out/
+.DS_Store
+
+# Kotlin
+.kotlin/
+
+# Frontend
+node_modules/
+dist/
+
+# Logs
+*.log
